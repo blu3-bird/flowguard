@@ -111,4 +111,4 @@ Name: count, dtype: int64
 
 #### # Insights: `Total Fwd Packet` and `Total Length of bwd packet` are also highly positive correlated to each other. 
 
-#### # Insights: `Flow Packets` and `Flow bytes` have weak postive correlation. 
+#### # Insights: `Flow Packets` and `Flow bytes` have weak postive correlation.
